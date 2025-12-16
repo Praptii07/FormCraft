@@ -39,4 +39,4 @@ FormCraft is a **MERN stack application** that allows users to **create, customi
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/praptii07/formcraft.git
+https://github.com/Praptii07/FormCraft.git
